@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rinsuna Mahani — BSc Mathematics · Applied AI, Data &amp; Backend Engineering</title>
+  <meta name="description" content="Portfolio of Rinsuna Mahani, BSc Mathematics final-year student at Sefako Makgatho Health Sciences University (SMU), Pretoria. Projects in offline-first AI, climate risk modeling, full-stack mobile platforms, and OT security." />
+  <meta property="og:title" content="Rinsuna Mahani — Portfolio" />
+  <meta property="og:description" content="BSc Mathematics Final-Year Student (SMU, Pretoria) building applied AI, data engineering, and backend systems for South African challenges." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rinsunamahani.github.io/" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#top" aria-label="Rinsuna Mahani home">
+        <span class="brand-mark" aria-hidden="true">RM</span>
+        <span>Rinsuna Mahani</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#about">Education &amp; Hackathons</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle color theme">
+          <span id="theme-label">Light mode</span>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero container" id="top">
+      <span class="eyebrow">BSc Mathematics Final-Year Student · SMU Pretoria</span>
+      <h1>Building applied AI, data &amp; backend systems for real South African problems.</h1>
+      <p class="hero-lead">
+        I'm <strong>Rinsuna Mahani</strong>, a final-year BSc Mathematics student at
+        <strong>Sefako Makgatho Health Sciences University (SMU)</strong> in Pretoria, South Africa.
+        My work spans offline-first multilingual NLP, parametric agricultural risk pricing,
+        full-stack Flask + React Native platforms, and operational-technology security prototypes.
+      </p>
+
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#projects">Explore Projects</a>
+        <a class="btn btn-secondary" href="https://github.com/RinsunaMahani" target="_blank" rel="noopener noreferrer">GitHub (@RinsunaMahani)</a>
+        <a class="btn btn-secondary" href="mailto:rinsunamahani@gmail.com">rinsunamahani@gmail.com</a>
+        <!-- Optional: add your CV PDF under assets/ and uncomment below
+        <a class="btn btn-secondary" href="assets/Rinsuna_Mahani_CV.pdf" target="_blank" rel="noopener noreferrer">Download CV</a>
+        -->
+      </div>
+
+      <div class="stats-strip" aria-label="Portfolio highlights">
+        <div class="stat-card">
+          <span class="stat-value">11 Languages</span>
+          <span class="stat-label">Offline-first SA NLP assistant (Bao AI)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">26 Universities</span>
+          <span class="stat-label">Course &amp; bursary matching (Campus Chommie)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">LP Dev 2026</span>
+          <span class="stat-label">Winning parametric risk entry (msIndex)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">478,761 Rows</span>
+          <span class="stat-label">National school dropout panel (2007–2025)</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-head">
+        <div>
+          <h2>Featured Projects</h2>
+          <p class="section-sub">Selected public and team engineering work spanning machine learning, actuarial risk modeling, full-stack mobile apps, and security.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by domain">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All (6)</button>
+          <button class="filter-btn" type="button" data-filter="ai-ml" aria-pressed="false">AI &amp; ML</button>
+          <button class="filter-btn" type="button" data-filter="full-stack" aria-pressed="false">Full-Stack</button>
+          <button class="filter-btn" type="button" data-filter="data-civic" aria-pressed="false">Data &amp; Civic</button>
+          <button class="filter-btn" type="button" data-filter="security" aria-pressed="false">Security</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="ai-ml">
+          <div class="project-top">
+            <div>
+              <h3>Bao AI</h3>
+              <p class="project-role">BSc Mathematics Final-Year Project · SMU</p>
+            </div>
+            <span class="project-badge">AI &amp; ML</span>
+          </div>
+          <p class="project-desc">
+            Offline-first multilingual AI assistant supporting all 11 spoken official South African languages without assuming constant connectivity.
+          </p>
+          <ul class="project-highlights">
+            <li>3.29M-parameter LSTM language classifier trained on NCHLT and quantised to TFLite / LiteRT for on-device inference.</li>
+            <li>Offline TF-IDF RAG pipeline achieving 100% top-1 self-retrieval accuracy across 38 reviewed knowledge-base rows, paired with Gemini cloud fallback and speech output.</li>
+            <li>Typed orchestrator pipeline, prompt-injection guardrails, Docker Compose setup, and GitHub Actions CI + CodeQL.</li>
+          </ul>
+          <ul class="tag-list" aria-label="Technologies used in Bao AI">
+            <li>Python</li>
+            <li>PyTorch / LiteRT</li>
+            <li>scikit-learn</li>
+            <li>Google GenAI</li>
+            <li>Streamlit</li>
+            <li>Docker</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/RinsunaMahani/bao-ai" target="_blank" rel="noopener noreferrer">Source &amp; Docs</a>
+            <a href="https://github.com/RinsunaMahani/bao-ai/blob/main/docs/TECHNICAL_REPORT.md" target="_blank" rel="noopener noreferrer">Technical Report</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="full-stack data-civic">
+          <div class="project-top">
+            <div>
+              <h3>Campus Chommie</h3>
+              <p class="project-role">FNB App of the Year Hackathon 2026 · Team PR</p>
+            </div>
+            <span class="project-badge">Full-Stack</span>
+          </div>
+          <p class="project-desc">
+            South African student lifecycle platform taking learners from matric course discovery to managing university deadlines and student allowances.
+          </p>
+          <ul class="project-highlights">
+            <li>Scores eligibility across all 26 South African public universities using institutional formulas (APS, UCT FPS, Stellenbosch) and 24 funding routes (NSFAS + 23 bursaries).</li>
+            <li>REST API built with Flask, SQLAlchemy, PostgreSQL, and Alembic migrations, backed by Docker and CI checks.</li>
+            <li>Cross-platform React Native + Expo Router mobile app written in TypeScript with Jest and ESLint.</li>
+          </ul>
+          <ul class="tag-list" aria-label="Technologies used in Campus Chommie">
+            <li>Flask</li>
+            <li>PostgreSQL</li>
+            <li>Alembic</li>
+            <li>React Native</li>
+            <li>Expo</li>
+            <li>TypeScript</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/RinsunaMahani/campus-chommie" target="_blank" rel="noopener noreferrer">Repository</a>
+            <a href="https://github.com/RinsunaMahani/campus-chommie/blob/main/docs/DATA_READINESS.md" target="_blank" rel="noopener noreferrer">Data Readiness</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ai-ml data-civic">
+          <div class="project-top">
+            <div>
+              <h3>msIndex</h3>
+              <p class="project-role">Winning Entry · LP Dev DataQuest 2026</p>
+            </div>
+            <span class="project-badge">Risk &amp; Climate ML</span>
+          </div>
+          <p class="project-desc">
+            Parametric maize drought-insurance engine for 12 districts in South Africa's maize triangle, from satellite ingestion to tamper-evident settlement.
+          </p>
+          <ul class="project-highlights">
+            <li>Automated pipeline pulling CHIRPS rainfall, ERA5-Land temperature/ET, and MODIS 250 m NDVI with leave-one-season-out ridge regression.</li>
+            <li>Actuarial pricing engine computing 1-in-200 VaR/TVaR tail capital via zero-inflated beta fits and aggregate stop-loss reinsurance splits.</li>
+            <li>HMAC-SHA256 hash-chained decision ledger, PDF term sheets, Claude/Gemini briefings, and interactive 3D deck.gl satellite map.</li>
+          </ul>
+          <ul class="tag-list" aria-label="Technologies used in msIndex">
+            <li>Python</li>
+            <li>scikit-learn</li>
+            <li>Streamlit</li>
+            <li>pydeck / deck.gl</li>
+            <li>rasterio</li>
+            <li>pytest CI</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/RinsunaMahani/msIndex" target="_blank" rel="noopener noreferrer">Repository</a>
+            <a href="https://github.com/RinsunaMahani/msIndex/actions" target="_blank" rel="noopener noreferrer">CI Runs</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="security">
+          <div class="project-top">
+            <div>
+              <h3>Ghost Grid</h3>
+              <p class="project-role">Critical Infrastructure Security Prototypes</p>
+            </div>
+            <span class="project-badge">Security</span>
+          </div>
+          <p class="project-desc">
+            Two complementary OT/enterprise defence prototypes protecting power, water, port, and rail infrastructure from intrusion and ransomware.
+          </p>
+          <ul class="project-highlights">
+            <li><strong>GhostGrid:</strong> Air-gapped Modbus TCP decoy environment with physics simulation, AI scenario director, SQLite SOC logging, and Streamlit console.</li>
+            <li><strong>Sealed Data Box:</strong> Monitored, battery-powered record vault that communicates over a signed lap-timed loop and freezes on ransomware patterns.</li>
+            <li>Packaged with Docker Compose, cryptographic signing (<code>cryptography</code>), Ruff linting, and automated pytest CI.</li>
+          </ul>
+          <ul class="tag-list" aria-label="Technologies used in Ghost Grid">
+            <li>Python</li>
+            <li>cryptography</li>
+            <li>Modbus TCP</li>
+            <li>Docker Compose</li>
+            <li>Streamlit</li>
+            <li>pytest</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/RinsunaMahani/ghost-grid" target="_blank" rel="noopener noreferrer">Repository</a>
+            <a href="https://github.com/RinsunaMahani/ghost-grid/blob/main/docs/how-it-works.md" target="_blank" rel="noopener noreferrer">Architecture Notes</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="full-stack data-civic">
+          <div class="project-top">
+            <div>
+              <h3>Akayza (KasiFlow)</h3>
+              <p class="project-role">GKHack26 · Team PR (with Mandla Baloyi)</p>
+            </div>
+            <span class="project-badge">Full-Stack</span>
+          </div>
+          <p class="project-desc">
+            Informal business and supplier-network application built for South Africa's township spaza-shop economy to turn cash trade into verifiable credit records.
+          </p>
+          <ul class="project-highlights">
+            <li>Supports daily stock, supplier orders, and owner-controlled credit ledgers with offline-capable handshake synchronization.</li>
+            <li>Flask + SQLAlchemy + Alembic + PostgreSQL backend paired with an Expo Router React Native TypeScript mobile client.</li>
+            <li>Includes automated backend test suites, ESLint/Jest frontend checks, and GitHub Actions CI.</li>
+          </ul>
+          <ul class="tag-list" aria-label="Technologies used in Akayza">
+            <li>Flask</li>
+            <li>PostgreSQL</li>
+            <li>React Native</li>
+            <li>Expo Router</li>
+            <li>TypeScript</li>
+            <li>GitHub Actions</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/MandlaBaloyi/KasiFlow" target="_blank" rel="noopener noreferrer">Team Repository</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ai-ml data-civic">
+          <div class="project-top">
+            <div>
+              <h3>School Dropout Early Warning System</h3>
+              <p class="project-role">Collaborative Civic Data Pipeline</p>
+            </div>
+            <span class="project-badge">Data &amp; ML</span>
+          </div>
+          <p class="project-desc">
+            National predictive pipeline estimating Grade 10–12 learner attrition risk per school so districts and NGOs can intervene early.
+          </p>
+          <ul class="project-highlights">
+            <li>Reconstructs a 2007–2025 panel across all 9 South African provinces (478,761 school-year rows; 12,433 secondary/combined schools) from open government datasets.</li>
+            <li>Automated ingestion, defect reconciliation, scikit-learn risk scoring, and interactive Streamlit dashboarding.</li>
+          </ul>
+          <ul class="tag-list" aria-label="Technologies used in School Dropout EWS">
+            <li>Python</li>
+            <li>pandas</li>
+            <li>scikit-learn</li>
+            <li>pdfplumber</li>
+            <li>Streamlit</li>
+            <li>Plotly</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/Mandla78/lp-dev-dataquest" target="_blank" rel="noopener noreferrer">Team Repository</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-head">
+        <div>
+          <h2>Technical Stack</h2>
+          <p class="section-sub">Core languages, frameworks, and engineering practices applied across academic and hackathon projects.</p>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Languages</h3>
+          <ul>
+            <li>Python (primary backend, ML &amp; data)</li>
+            <li>TypeScript &amp; JavaScript</li>
+            <li>Java &amp; SQL</li>
+            <li>HTML5 &amp; CSS3</li>
+          </ul>
+        </div>
+        <div class="skill-box">
+          <h3>Backend &amp; Databases</h3>
+          <ul>
+            <li>Flask, Gunicorn, Marshmallow</li>
+            <li>PostgreSQL, SQLAlchemy, Alembic</li>
+            <li>JWT auth, bcrypt, rate limiting</li>
+            <li>Streamlit interactive data apps</li>
+          </ul>
+        </div>
+        <div class="skill-box">
+          <h3>Applied AI &amp; Quantitative ML</h3>
+          <ul>
+            <li>PyTorch, TensorFlow Lite / LiteRT</li>
+            <li>scikit-learn, pandas, NumPy, SciPy</li>
+            <li>TF-IDF RAG &amp; Sentence Transformers</li>
+            <li>Google GenAI &amp; Anthropic SDKs</li>
+          </ul>
+        </div>
+        <div class="skill-box">
+          <h3>Mobile &amp; Geospatial</h3>
+          <ul>
+            <li>React Native, Expo, Expo Router</li>
+            <li>React &amp; Jest Testing Library</li>
+            <li>pydeck / deck.gl 3D satellite maps</li>
+            <li>rasterio, CHIRPS, MODIS, ERA5</li>
+          </ul>
+        </div>
+        <div class="skill-box">
+          <h3>DevOps, Testing &amp; Security</h3>
+          <ul>
+            <li>Docker &amp; Docker Compose</li>
+            <li>GitHub Actions CI &amp; CodeQL</li>
+            <li>pytest, Ruff, ESLint, gitleaks</li>
+            <li>HMAC-SHA256 ledgers &amp; <code>cryptography</code></li>
+          </ul>
+        </div>
+        <div class="skill-box">
+          <h3>Mathematical Foundations</h3>
+          <ul>
+            <li>Statistical modeling &amp; time-series splits</li>
+            <li>Tail-risk pricing (VaR / TVaR, zero-inflated beta)</li>
+            <li>Applied probability &amp; optimisation</li>
+            <li>Reproducible evaluation &amp; error analysis</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-head">
+        <div>
+          <h2>Education &amp; Milestones</h2>
+          <p class="section-sub">Academic grounding in mathematics paired with rapid prototyping in competitive hackathons.</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="panel">
+          <h3>Education &amp; Focus</h3>
+          <p>
+            Currently completing my <strong>Bachelor of Science (BSc) in Mathematics</strong> at
+            <strong>Sefako Makgatho Health Sciences University (SMU)</strong> in Pretoria, South Africa.
+            My coursework and final-year research focus on connecting mathematical rigor—probability,
+            statistical modeling, and optimisation—with practical software engineering.
+          </p>
+          <p>
+            Outside lectures, I enjoy building end-to-end systems designed for South African realities:
+            low-connectivity environments, indigenous language access, transparent public-interest risk engines,
+            and resilient backend APIs.
+          </p>
+        </div>
+
+        <div class="panel">
+          <h3>Selected Hackathons &amp; Recognition</h3>
+          <ul class="timeline">
+            <li>
+              <span class="timeline-meta">2026</span>
+              <span class="timeline-title">LP Dev DataQuest — Winning Entry (msIndex)</span>
+              <p class="timeline-detail">Built an end-to-end parametric maize drought insurance model, actuarial pricing engine, and 3D satellite map.</p>
+            </li>
+            <li>
+              <span class="timeline-meta">September 2026</span>
+              <span class="timeline-title">Entelect Hack&lt;IT&gt; — Photospheria</span>
+              <p class="timeline-detail">Competed in Entelect's annual engineering hackathon on root-cause analysis and constrained schedule optimisation.</p>
+            </li>
+            <li>
+              <span class="timeline-meta">2026</span>
+              <span class="timeline-title">FNB App of the Year Hackathon — Team PR</span>
+              <p class="timeline-detail">Co-built Campus Chommie across all 26 SA public universities with Flask, PostgreSQL, and React Native/Expo.</p>
+            </li>
+            <li>
+              <span class="timeline-meta">2026</span>
+              <span class="timeline-title">GKHack26 (Geekulcha) — Team PR</span>
+              <p class="timeline-detail">Co-built Akayza (KasiFlow) for South Africa's informal spaza-shop economy.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="contact-box">
+        <div>
+          <h2 style="margin: 0 0 0.35rem;">Let's Connect</h2>
+          <p class="section-sub" style="margin: 0;">
+            Open to graduate programmes, software/data/AI internships, and collaborative technical builds.
+          </p>
+          <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:rinsunamahani@gmail.com">Email Me</a>
+          <button class="btn btn-secondary" id="copy-email-btn" type="button" data-email="rinsunamahani@gmail.com">Copy Email</button>
+          <a class="btn btn-secondary" href="https://github.com/RinsunaMahani" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <!-- Optional: add your LinkedIn profile URL below
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/YOUR-HANDLE" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container site-footer">
+    <span>&copy; 2026 Rinsuna Mahani · Pretoria, South Africa</span>
+    <span>Built with semantic HTML, CSS &amp; vanilla JS · Hosted on GitHub Pages</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
